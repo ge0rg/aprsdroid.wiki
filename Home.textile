@@ -22,4 +22,5 @@ h2. TODO
 
 # Make nifty icon
 # Add EditText boxes for ssid and message to main screen
+# Allow to change displayed icon
 # Add log window for previous tracks
