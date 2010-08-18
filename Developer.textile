@@ -4,7 +4,7 @@ APRSdroid is written in Scala. To compile it, you will need the Scala compiler a
 
 h2. Required tools
 
-*Scala*: Because there were some issues with Scala code on Android 1.5, you need to use the "Scala 2.8 prerelease":http://www.scala-lang.org/downloads (scroll down to 2.8.x). After unpacking, copy @scala-compiler.jar@and @scala-runtime.jar@ from @lib/@ to @aprsdroid/tools/@. I have been using scala-2.8.0.r20327-b20091231020112 - compared to it, RC2 brings another 15KByte of additional weight into the APK.
+*Scala*: Because there were some issues with Scala code on Android 1.5, you need to use the "Scala 2.8 prerelease":http://www.scala-lang.org/downloads (scroll down to 2.8.x). After unpacking, copy @scala-compiler.jar@and @scala-library.jar@ from @lib/@ to @aprsdroid/tools/@. I have been using scala-2.8.0.r20327-b20091231020112 - compared to it, RC2 brings another 15KByte of additional weight into the APK.
 
 *ProGuard*: get the current version "from SourceForge":http://sourceforge.net/project/showfiles.php?group_id=54750 and copy the @proguard.jar@ from the archive to @aprsdroid/tools/@.
 
