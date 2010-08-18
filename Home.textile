@@ -2,6 +2,10 @@ h1. APRSdroid
 
 APRSdroid is meant to be an application for pushing your current GPS coordinates (and maybe also messages, some day) to the "APRS-IS":http://aprs-is.net/ network.
 
+h2. Download
+
+More or less usable builds are available from "the download repository":http://duenndns.de/aprsdroid/
+
 h2. State of Development
 
 This project is in an early alpha phase. Feel free to contribute!
