@@ -9,3 +9,10 @@ This project is in an early alpha phase. Feel free to contribute!
 h2. Features
 
 So far, APRSdroid can display your current location on screen. Good luck.
+
+h2. TODO
+
+# Implement creation of APRS packets
+# Post packets using "HTTP or UDP":http://aprs-is.net/SendOnlyPorts.aspx
+# Configuration dialog for callsign, update period, server
+# Make nifty icon
