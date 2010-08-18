@@ -30,3 +30,11 @@ Unfortunately, there is no easy way in Android to receive location updates when 
 h2. Await speed & bearing
 
 With this setting, the GPS receiver is kept on until it provides speed and bearing. This is useful if you want to provide a better report, however it slightly increases the battery usage.
+
+h2. Network Protocol and Server
+
+You can choose different protocols to send updates:
+
+ * *UDP Port 8080* - the packet is sent via UDP. This is unreliable and packets may be lost without a message.
+ * *HTTP POST* - packets are sent via "HTTP":http://aprs-is.net/SendOnlyPorts.aspx. This is more reliable, however causes higher traffic.
+ * *TCP connection* (experimental as of 0.7+) - allows sending and receiving beacons from nearby stations.
