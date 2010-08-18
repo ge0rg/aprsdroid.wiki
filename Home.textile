@@ -20,7 +20,9 @@ The following TODO items have been implemented:
 
 h2. TODO
 
-# Make nifty icon
+# Send speed + direction + altitude if available
+# Make more nifty icon
+# Optinnally display notification when in background
 # Add EditText boxes for ssid and message to main screen
 # Allow to change displayed icon
 # Add log window for previous tracks
