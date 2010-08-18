@@ -1,0 +1,26 @@
+h2. Callsign and passcode
+
+These values are used to identify you as a HAM radio operator.
+
+h2. SSID, Symbol, status message
+
+The SSID represents the basic type of device you want to represent. Typical values are *7* for handheld, *9* for mobile or *10* for APRS-IS.
+
+In the APRS symbol field you can enter the text representation of your symbol. @/$@ represents a Phone (booth) icon, @/[@ is a running person. Please check the "APRS symbol reference":http://wa8lmf.net/aprs/APRS_symbols.htm for a full list and encoding rules. You can use overlay symbols as well!
+
+h2. Update distance and interval
+
+The values for update distance and interval are always checked together, before an update is sent. This is meant to reduce the traffic on the APRS radio band.
+
+If you want to send updates every minute, regardless of your movement, you have to set the following:
+
+ * *Update interval: 1* [min]
+ * *Update distance: 0* [km]
+
+*Never ever set both interval and distance to 0!*
+
+Unfortunately, there is no easy way in Android to receive location updates when either condition is met, without using too much battery.
+
+h2. Await speed & bearing
+
+With this setting, the GPS receiver is kept on until it provides speed and bearing. This is useful if you want to provide a better report, however it slightly increases the battery usage.
