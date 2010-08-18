@@ -14,6 +14,8 @@ Once you have downloaded the software, check the [[settings]] page for hints on 
 
 h2. Contribute
 
+APRSdroid needs a nice logo corresponding to the "Android icon design guides":http://developer.android.com/guide/practices/ui_guidelines/icon_design.html - maybe something involving a green robot and/or a handset or a TNC or something else. The author is graphically impaired but will accept reasonable designs for inclusion.
+
 We have created an "APRSdroid translation project":https://translations.launchpad.net/aprsdroid/master/+pots/aprsdroid at launchpad. You can now help translate APRSdroid into your mother tongue!
 
 The current version of APRSdroid (starting with 0.6.1) comes with support for Danish, German, Japanese, Norwegian, (Polish) and Turkish. Many thanks to the contributors, and do not hesitate to contact the author in case of problems!
