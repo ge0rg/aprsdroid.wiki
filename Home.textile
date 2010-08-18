@@ -8,6 +8,10 @@ h2. Download
 
 More or less usable builds are available from "the download repository":http://duenndns.de/aprsdroid/
 
+h2. Screenshots
+
+|!http://duenndns.de/aprsdroid/screenshots/main.png!|!http://duenndns.de/aprsdroid/screenshots/prefs1.png!|
+
 h2. State of Development
 
 This project is in a beta phase. Feel free to contribute!
