@@ -16,6 +16,8 @@ h2. Contribute
 
 We have created an "APRSdroid translation project":https://translations.launchpad.net/aprsdroid/master/+pots/aprsdroid at launchpad. You can now help translate APRSdroid into your mother tongue!
 
+The current version of APRSdroid (starting with 0.6.1) comes with support for Danish, German, Japanese, Norwegian, (Polish) and Turkish. Many thanks to the contributors, and do not hesitate to contact the author in case of problems!
+
 h2. Screenshots
 
 |!http://duenndns.de/aprsdroid/screenshots/main.png!|!http://duenndns.de/aprsdroid/screenshots/prefs1.png!|
