@@ -33,7 +33,9 @@ The following TODO items have been implemented:
 h2. TODO
 
 # Make more nifty icon
-# Optinnally display notification when in background
 # Add EditText boxes for ssid and message to main screen
-# Allow to change displayed icon (needs a proper graphical selector)
+# Add a night mode theme
+# Allow to change displayed icon (needs a proper graphical selector, or at least a list view)
 # Add log window for previous tracks
+# Change distance and interval to sliders (would fix crash on invalid input as well)
+# Optionnally display notification when in background
