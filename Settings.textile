@@ -6,9 +6,11 @@ You can use an "APRS password generator":http://zielkeassociates.com/~jack/aprs-
 
 h2. SSID, Symbol, status message
 
-The SSID represents the basic type of device you want to represent. Typical values are *7* for handheld, *9* for mobile or *10* for APRS-IS.
+The *SSID* represents the basic type of device you want to represent. Typical values are *7* for handheld, *9* for mobile or *10* for APRS-IS.
 
-In the APRS symbol field you can enter the text representation of your symbol. @/$@ represents a Phone (booth) icon, @/[@ is a running person. Please check the "APRS symbol reference":http://wa8lmf.net/aprs/APRS_symbols.htm for a full list and encoding rules. You can use overlay symbols as well!
+In the *APRS symbol* field you can enter the text representation of your symbol. @/$@ represents a Phone (booth) icon, @/[@ is a running person. Please check the "APRS symbol reference":http://wa8lmf.net/aprs/APRS_symbols.htm for a full list and encoding rules. You can use overlay symbols as well!
+
+The *status message* can contain information about yourself, but you can as well post your QRG in it: just write the frequency as *xxx.xxxMHz* or use "other optional fields":http://aprs.org/info/freqspec.txt.
 
 h2. Update distance and interval
 
