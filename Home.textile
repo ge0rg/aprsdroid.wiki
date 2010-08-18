@@ -33,6 +33,7 @@ The following TODO items have been implemented:
 h2. TODO
 
 # Make more nifty icon
+# Major rework of main screen (larger packet font)
 # Add EditText boxes for ssid and message to main screen
 # Add a night mode theme
 # Allow to change displayed icon (needs a proper graphical selector, or at least a list view)
