@@ -2,6 +2,8 @@ h2. Callsign and passcode
 
 These values are used to identify you as a HAM radio operator.
 
+You can use an "APRS password generator":http://zielkeassociates.com/~jack/aprs-xo/aprspass/ to generate the appropriate password. Of course this is only legal if you have an operating license!
+
 h2. SSID, Symbol, status message
 
 The SSID represents the basic type of device you want to represent. Typical values are *7* for handheld, *9* for mobile or *10* for APRS-IS.
