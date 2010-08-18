@@ -4,6 +4,8 @@ APRSdroid is an Android application for pushing your current GPS coordinates (an
 
 APRSdroid is Open Source Software written in Scala.
 
+Feel free to join "#aprsdroid":http://java.freenode.net/index.php?channel=aprsdroid on FreeNode!
+
 h2. Download
 
 More or less usable builds are available from "the download repository":http://duenndns.de/aprsdroid/
@@ -25,10 +27,10 @@ The following TODO items have been implemented:
 * Configuration dialog for callsign, update period, server
 * Add a Welcome + HAM-only dialog window
 * Send speed + direction + altitude if available
+* Posted on some Markets: "SlideME":http://slideme.org/application/aprsdroid "AndAppStore":http://andappstore.com/AndroidApplications/apps/APRSdroid
 
 h2. TODO
 
-# Post on some Markets
 # Make more nifty icon
 # Optinnally display notification when in background
 # Add EditText boxes for ssid and message to main screen
