@@ -1,6 +1,8 @@
 h1. APRSdroid
 
-APRSdroid is meant to be an application for pushing your current GPS coordinates (and maybe also messages, some day) to the "APRS-IS":http://aprs-is.net/ network.
+APRSdroid is an Android application for pushing your current GPS coordinates (and maybe also messages, some day) to the "APRS-IS":http://aprs-is.net/ network.
+
+APRSdroid is Open Source Software written in Scala.
 
 h2. Download
 
@@ -8,23 +10,23 @@ More or less usable builds are available from "the download repository":http://d
 
 h2. State of Development
 
-This project is in an early alpha phase. Feel free to contribute!
+This project is in a beta phase. Feel free to contribute!
 
 h2. Features
 
 The following TODO items have been implemented:
 
-# Creation of APRS packets
-# Post packets using "HTTP or UDP":http://aprs-is.net/SendOnlyPorts.aspx
-# Configuration dialog for callsign, update period, server
+* Creation of APRS packets
+* Post packets using "HTTP or UDP":http://aprs-is.net/SendOnlyPorts.aspx
+* Configuration dialog for callsign, update period, server
+* Add a Welcome + HAM-only dialog window
+* Send speed + direction + altitude if available
 
 h2. TODO
 
-# Add a Welcome + HAM-only dialog window
 # Post on some Markets
-# Send speed + direction + altitude if available
 # Make more nifty icon
 # Optinnally display notification when in background
 # Add EditText boxes for ssid and message to main screen
-# Allow to change displayed icon
+# Allow to change displayed icon (needs a proper graphical selector)
 # Add log window for previous tracks
