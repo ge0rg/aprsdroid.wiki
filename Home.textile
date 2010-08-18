@@ -20,6 +20,8 @@ The following TODO items have been implemented:
 
 h2. TODO
 
+# Add a Welcome + HAM-only dialog window
+# Post on some Markets
 # Send speed + direction + altitude if available
 # Make more nifty icon
 # Optinnally display notification when in background
