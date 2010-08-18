@@ -47,4 +47,8 @@ h2. TODO
 # Add a night mode theme
 # Allow to change displayed icon (needs a proper graphical selector, or at least a list view)
 # Change distance and interval to sliders (would fix crash on invalid input as well)
+# Alternatively: implement smart beaconing
 # Optionnally display notification when in background
+# Map display
+# Bluetooth TNC support
+# use soundcard for RX/TX
