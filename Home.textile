@@ -12,6 +12,10 @@ More or less usable builds are available from "the download repository":http://d
 
 Once you have downloaded the software, check the [[settings]] page for hints on its configuration.
 
+h2. Contribute
+
+We have created an "APRSdroid translation project":https://translations.launchpad.net/aprsdroid/master/+pots/aprsdroid at launchpad. You can now help translate APRSdroid into your mother tongue!
+
 h2. Screenshots
 
 |!http://duenndns.de/aprsdroid/screenshots/main.png!|!http://duenndns.de/aprsdroid/screenshots/prefs1.png!|
