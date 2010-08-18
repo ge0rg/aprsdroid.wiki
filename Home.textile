@@ -1,1 +1,11 @@
-Welcome to the aprsdroid wiki!
+h1. APRSdroid
+
+APRSdroid is meant to be an application for pushing your current GPS coordinates (and maybe also messages, some day) to the "APRS-IS":http://aprs-is.net/ network.
+
+h2. State of Development
+
+This project is in an early alpha phase. Feel free to contribute!
+
+h2. Features
+
+So far, APRSdroid can display your current location on screen. Good luck.
