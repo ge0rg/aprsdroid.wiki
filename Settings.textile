@@ -21,6 +21,8 @@ If you want to send updates every minute, regardless of your movement, you have 
 
 Unfortunately, there is no easy way in Android to receive location updates when either condition is met, without using too much battery.
 
+*WARNING:* This is still buggy in 0.5.1 - if you have either value set to 0, APRSdroid might start flooding the APRS network. Please set both to sane values (1/1 is OK) until an update is pushed!
+
 h2. Await speed & bearing
 
 With this setting, the GPS receiver is kept on until it provides speed and bearing. This is useful if you want to provide a better report, however it slightly increases the battery usage.
