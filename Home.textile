@@ -1,4 +1,4 @@
-h1. APRSdroid - APRS for Android
+h1. !http://aprsdroid.org/aprsdroid.png! APRSdroid - APRS for Android
 
 APRSdroid is an Android application for pushing your current GPS coordinates (and maybe also messages, some day) to the "APRS-IS":http://aprs-is.net/ network.
 
@@ -13,6 +13,8 @@ More or less usable builds are available from "the download repository":http://a
 Once you have downloaded the software, check the [[settings]] page for hints on its configuration.
 
 h2. Contribute
+
+If you want to compile APRSdroid, visit the [[Developer]] page!
 
 We have created an "APRSdroid translation project":https://translations.launchpad.net/aprsdroid/master/+pots/aprsdroid at launchpad. You can now help translate APRSdroid into your mother tongue!
 
