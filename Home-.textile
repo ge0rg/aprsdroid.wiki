@@ -8,7 +8,9 @@ Feel free to join "#aprsdroid":http://java.freenode.net/index.php?channel=aprsdr
 
 h2. Download
 
-More or less usable builds are available from "the download repository":http://aprsdroid.org/download/
+"!http://aprsdroid.org/qr.png! Download the latest APK":http://aprsdroid.org/get
+
+Older builds and release versions are available from "the download repository":http://aprsdroid.org/download/
 
 Once you have downloaded the software, check the [[settings]] page for hints on its configuration.
 
