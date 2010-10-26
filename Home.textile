@@ -35,7 +35,7 @@ h2. Features
 The following TODO items have been implemented:
 
 * Creation of APRS packets
-* Post packets using "HTTP or UDP":http://aprs-is.net/SendOnlyPorts.aspx
+* Post packets using "HTTP, UDP":http://aprs-is.net/SendOnlyPorts.aspx, TCP or AFSK via speaker
 * Configuration dialog for callsign, update period, server
 * Add a Welcome + HAM-only dialog window
 * Send speed + direction + altitude if available
@@ -55,4 +55,5 @@ h2. TODO
 # Optionnally display notification when in background
 # Map display
 # Bluetooth TNC support
-# use soundcard for RX/TX
+# use soundcard for RX (TX works already)
+# Stop logging on low battery
