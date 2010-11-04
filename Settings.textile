@@ -33,8 +33,26 @@ With this setting, the GPS receiver is kept on until it provides speed and beari
 
 h2. Network Protocol and Server
 
-You can choose different protocols to send updates:
+You can choose different protocols to send updates, and you need to find a server which accepts the chosen protocol.
 
- * *UDP Port 8080* - the packet is sent via UDP. This is unreliable and packets may be lost without a message.
- * *HTTP POST* - packets are sent via "HTTP":http://aprs-is.net/SendOnlyPorts.aspx. This is more reliable, however causes higher traffic.
- * *TCP connection* (experimental as of 0.7+) - allows sending and receiving beacons from nearby stations.
+h3. UDP Port 8080
+
+The packet is sent via UDP. This is unreliable and packets may be lost without a message. Nevertheless, because there is no feedback, APRSdroid shows them as "UDP OK". You need to check an external reference like aprs.fi to see if your packets actually arrived.
+
+*Possible server:* srvr.aprs-is.net
+
+h3. HTTP POST
+
+Packets are sent via "HTTP":http://aprs-is.net/SendOnlyPorts.aspx. This is more reliable than UDP, however causes higher traffic.
+
+*Possible server:* srvr.aprs-is.net
+
+h3. TCP connection
+
+This maintains a connection to an APRS-IS server, as long as your tracking service is running. You will receive packets from near-by stations (use the **Neighbour radius** option).
+
+You should choose a server in your region from the "APRS-IS server list":http://www.aprs-is.net/APRSServers.aspx
+
+h3. AFSK via Speaker
+
+You can connect the audio output (or a bluetooth headset) to your radio transceiver. APRSdroid will modulate its packets directly via AFSK. The server value is ignored.
