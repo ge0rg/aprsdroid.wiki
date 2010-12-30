@@ -20,11 +20,11 @@ If you want to compile APRSdroid, visit the [[Developer]] page!
 
 We have created an "APRSdroid translation project":https://translations.launchpad.net/aprsdroid/master/+pots/aprsdroid at launchpad. You can now help translate APRSdroid into your mother tongue!
 
-The current version of APRSdroid (starting with 0.6.1) comes with support for Danish, German, Japanese, Norwegian, (Polish) and Turkish. Many thanks to the contributors, and do not hesitate to contact the author in case of problems!
+The default APRS icons are really ancient. A remake of the set in scalable SVG (which would look good even scaled down to 12x12 pixels) would be really awesome.
 
 h2. Screenshots
 
-|!http://aprsdroid.org/download/screenshots/main.png!|!http://aprsdroid.org/download/screenshots/prefs1.png!|
+|!http://aprsdroid.org/download/screenshots/mapview.png!|!http://aprsdroid.org/download/screenshots/main-0.7.png!|
 
 h2. State of Development
 
@@ -32,17 +32,16 @@ This project is in a beta phase. Feel free to contribute!
 
 h2. Features
 
-The following TODO items have been implemented:
+The following features are supported by APRSdroid:
 
-* Creation of APRS packets
+* Creation of APRS position reports
 * Post packets using "HTTP, UDP":http://aprs-is.net/SendOnlyPorts.aspx, TCP or AFSK via speaker
 * Configuration dialog for callsign, update period, server
-* Add a Welcome + HAM-only dialog window
 * Send speed + direction + altitude if available
 * Posted on some Markets: "SlideME":http://slideme.org/application/aprsdroid "AndAppStore":http://andappstore.com/AndroidApplications/apps/APRSdroid
-* Make more nifty icon
-* Major rework of main screen (larger packet font)
-* Add log window for previous tracks - now in the main window
+* Log window for previous tracks
+* Map view of neighbor stations (so far only with TCP)
+* Display status bar notification when in background
 
 h2. TODO
 
@@ -52,8 +51,6 @@ h2. TODO
 # Allow to change displayed icon (needs a proper graphical selector, or at least a list view)
 # Change distance and interval to sliders (would fix crash on invalid input as well)
 # Alternatively: implement smart beaconing
-# Optionnally display notification when in background
-# Map display
 # Bluetooth TNC support
 # use soundcard for RX (TX works already)
 # Stop logging on low battery
