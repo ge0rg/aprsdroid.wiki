@@ -28,7 +28,7 @@ h2. Screenshots
 
 h2. State of Development
 
-This project is in a beta phase. Feel free to contribute!
+This project is in a beta phase. Plans exist to release version 1.0 to the Android market in the first half of 2011.
 
 h2. Features
 
@@ -43,14 +43,18 @@ The following features are supported by APRSdroid:
 * Map view of neighbor stations (so far only with TCP)
 * Display status bar notification when in background
 
-h2. TODO
+h2. TODO for versions 1.x
 
-# Add EditText boxes for ssid and message to main screen
 # Settings profiles (walking / driving / ...; storing the SSID, icon and update ranges)
 # Add a night mode theme
-# Allow to change displayed icon (needs a proper graphical selector, or at least a list view)
+# Graphical selector for the APRS icon
 # Change distance and interval to sliders (would fix crash on invalid input as well)
-# Alternatively: implement smart beaconing
+# Implement smart beaconing
 # Bluetooth TNC support
 # use soundcard for RX (TX works already)
 # Stop logging on low battery
+
+h2. TODO for version 2.0
+
+# Digipeater mode
+# Multiple parallel backends
