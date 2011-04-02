@@ -1,0 +1,7 @@
+*This page exists solely for archival reasons. Please do not take it too seriously*
+
+Due to repeated and massive negative feedback from the Amateur Radio community ("__Your app means the end for the HAM radio spirit!__", "__Non-amateurs will flood the APRS-IS network__", "__Add this utterly important feature now, OR ELSE!__", "__But I have no data plan!__"), the author sees no further sense in continuing the work on APRSdroid. There has been no significant development since the start of the year; now is the time to admit the death of APRSdroid.
+
+Binary distribution has stopped, if somebody is interested they can get the source and compile for themselves. However, "read this well meant advice first":http://blog.g4ilo.com/2010/10/advice-to-amateur-programmers.html.
+
+ Please don't contact the author with any issues regarding this project.
