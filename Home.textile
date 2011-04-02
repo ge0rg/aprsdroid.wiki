@@ -6,10 +6,55 @@ APRSdroid is Open Source Software written in Scala.
 
 Feel free to join "#aprsdroid":http://java.freenode.net/index.php?channel=aprsdroid on FreeNode!
 
-h2. End of APRSdroid Development
+h2. Download
 
-Due to repeated and massive negative feedback from the Amateur Radio community ("__Your app means the end for the HAM radio spirit!__", "__Non-amateurs will flood the APRS-IS network__", "__Add this utterly important feature now, OR ELSE!__", "__But I have no data plan!__"), the author sees no further sense in continuing the work on APRSdroid. There has been no significant development since the start of the year; now is the time to admit the death of APRSdroid.
+"!http://aprsdroid.org/qr.png! Download the latest APK":http://aprsdroid.org/get
 
-Binary distribution has stopped, if somebody is interested they can get the source and compile for themselves. However, "read this well meant advice first":http://blog.g4ilo.com/2010/10/advice-to-amateur-programmers.html.
+Older builds and release versions are available from "the download repository":http://aprsdroid.org/download/
 
- Please don't contact the author with any issues regarding this project.
+Once you have downloaded the software, check the [[settings]] page for hints on its configuration.
+
+h2. Contribute
+
+If you want to compile APRSdroid, visit the [[Developer]] page!
+
+We have created an "APRSdroid translation project":https://translations.launchpad.net/aprsdroid/master/+pots/aprsdroid at launchpad. You can now help translate APRSdroid into your mother tongue!
+
+The default APRS icons are really ancient. A remake of the set in scalable SVG (which would look good even scaled down to 12x12 pixels) would be really awesome.
+
+h2. Screenshots
+
+|!http://aprsdroid.org/download/screenshots/mapview.png!|!http://aprsdroid.org/download/screenshots/main-0.7.png!|
+
+h2. State of Development
+
+This project is in a beta phase. Plans exist to release version 1.0 to the Android market in the first half of 2011.
+
+h2. Features
+
+The following features are supported by APRSdroid:
+
+* Creation of APRS position reports
+* Post packets using "HTTP, UDP":http://aprs-is.net/SendOnlyPorts.aspx, TCP or AFSK via speaker
+* Configuration dialog for callsign, update period, server
+* Send speed + direction + altitude if available
+* Posted on some Markets: "SlideME":http://slideme.org/application/aprsdroid "AndAppStore":http://andappstore.com/AndroidApplications/apps/APRSdroid
+* Log window for previous tracks
+* Map view of neighbor stations (so far only with TCP)
+* Display status bar notification when in background
+
+h2. TODO for versions 1.x
+
+# Settings profiles (walking / driving / ...; storing the SSID, icon and update ranges)
+# Add a night mode theme
+# Graphical selector for the APRS icon
+# Change distance and interval to sliders (would fix crash on invalid input as well)
+# Implement smart beaconing
+# Bluetooth TNC support
+# use soundcard for RX (TX works already)
+# Stop logging on low battery
+
+h2. TODO for version 2.0
+
+# Digipeater mode
+# Multiple parallel backends
