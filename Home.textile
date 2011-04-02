@@ -6,6 +6,12 @@ APRSdroid is Open Source Software written in Scala.
 
 Feel free to join "#aprsdroid":http://java.freenode.net/index.php?channel=aprsdroid on FreeNode!
 
+h2. Project News
+
+The [[rumors about APRSdroid's death|End of APRSdroid Development]] are greatly exaggerated. Release 1.0 will be released to Android Market in the next month(s?) and will allow you to support the App's development financially. You can "get a glimpse":http://aprsdroid.org/b1 of the current development already.
+
+Also, feel free to donate old Android handsets :)
+
 h2. Download
 
 "!http://aprsdroid.org/qr.png! Download the latest APK":http://aprsdroid.org/get
