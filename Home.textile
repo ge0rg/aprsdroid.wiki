@@ -14,9 +14,9 @@ Also, feel free to donate old Android handsets :)
 
 h2. Download
 
-"!http://aprsdroid.org/qr.png! Download the latest APK":http://aprsdroid.org/get
+"!http://aprsdroid.org/qr-market.png! Get it on the Market":https://market.android.com/details?id=org.aprsdroid.app
 
-Older builds and release versions are available from "the download repository":http://aprsdroid.org/download/
+APRSdroid builds and release versions are available from "the download repository":http://aprsdroid.org/download/
 
 Once you have downloaded the software, check the [[settings]] page for hints on its configuration.
 
