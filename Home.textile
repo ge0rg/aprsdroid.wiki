@@ -1,14 +1,20 @@
 h1. !http://aprsdroid.org/aprsdroid.png! APRSdroid - APRS for Android
 
+h2. "APRSdroid Home Page":http://aprsdroid.org/
+
 APRSdroid is an Android application for pushing your current GPS coordinates (and maybe also messages, some day) to the "APRS-IS":http://aprs-is.net/ network.
 
 APRSdroid is Open Source Software written in Scala.
 
-Feel free to join "#aprsdroid":http://java.freenode.net/index.php?channel=aprsdroid on FreeNode!
+Feel free to join "#aprsdroid":http://webchat.freenode.net/?channels=aprsdroid on FreeNode!
 
 h2. Project News
 
-The [[rumors about APRSdroid's death|End of APRSdroid Development]] are greatly exaggerated. Release 1.0 will be released to Android Market in the next month(s?) and will allow you to support the App's development financially. You can "get a glimpse":http://aprsdroid.org/b1 of the current development already.
+APRSdroid 1.0 has been released to "Android Market":https://market.android.com/details?id=org.aprsdroid.app, and it has a new (mobile-optimized) "home page":http://aprsdroid.org/.
+
+h2. Older news
+
+*2011-04-02* The [[rumors about APRSdroid's death|End of APRSdroid Development]] are greatly exaggerated. Release 1.0 will be released to Android Market in the next month(s?) and will allow you to support the App's development financially. You can "get a glimpse":http://aprsdroid.org/b1 of the current development already.
 
 Also, feel free to donate old Android handsets :)
 
@@ -30,7 +36,7 @@ The default APRS icons are really ancient. A remake of the set in scalable SVG (
 
 h2. Screenshots
 
-|!http://aprsdroid.org/download/screenshots/mapview.png!|!http://aprsdroid.org/download/screenshots/main-0.7.png!|
+|!http://aprsdroid.org/shots/hub.png!|!http://aprsdroid.org/shots/mapview.png!|
 
 h2. State of Development
 
