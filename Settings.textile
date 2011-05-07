@@ -2,7 +2,7 @@ h2. Callsign and passcode
 
 These values are used to identify you as a HAM radio operator.
 
-You can use your existing APRS-IS passcode or "request a passcode":http://aprsdroid.org/passcode/ if you are new to APRS-IS.
+The passcode is required by the APRS-IS network and not specific to APRSdroid. You can use your existing APRS-IS passcode or "request a passcode":http://aprsdroid.org/passcode/ if you are new to APRS-IS.
 
 h2. SSID, Symbol, status message
 
@@ -21,23 +21,36 @@ If you want to send updates every minute, regardless of your movement, you have 
  * *Update interval: 1* [min]
  * *Update distance: 0* [km]
 
-*Never ever set both interval and distance to 0!*
-
 Unfortunately, there is no easy way in Android to receive location updates when either condition is met, without using too much battery.
 
-*WARNING:* This is still buggy in 0.5.1 - if you have either value set to 0, APRSdroid might start flooding the APRS network. Please set both to sane values (1/1 is OK) until an update is pushed!
+h2. GPS Precision
 
-h2. Await speed & bearing
+The *GPS precision* setting allows to tune position quality vs. battery use. *Low* will use the first GPS result available; *Medium* will keep GPS on for 30 seconds and use the latest result; *High* will keep GPS on all the time.
 
-With this setting, the GPS receiver is kept on until it provides speed and bearing. This is useful if you want to provide a better report, however it slightly increases the battery usage.
+h2. Network Location
 
-h2. Network Protocol and Server
+The network location field allows to use GSM/3G and WiFi networks to obtain your position. This data is not very precise (100m..10km) and can cause duplicate position reports. However, it has a significantly lower battery use than GPS.
 
-You can choose different protocols to send updates, and you need to find a server which accepts the chosen protocol.
+h2. Connection Type
 
-h3. UDP Port 8080
+Use this setting to choose what protocol APRSdroid should use. You can configure the chosen protocol using *Connection Preferences*.
 
-The packet is sent via UDP. This is unreliable and packets may be lost without a message. Nevertheless, because there is no feedback, APRSdroid shows them as "UDP OK". You need to check an external reference like aprs.fi to see if your packets actually arrived.
+The following protocols are available as of 1.0:
+
+h3. TCP Connection
+
+This is the default and suggested connection type. It allows sending position reports and receiving packets from other (nearby) stations.
+
+This setting maintains a bidirectional connection to an APRS-IS server, as long as the tracking service is running.
+
+You can use the *Neighbor radius* to set the area you are interested in, and the *Message filter* to receive "selected packets":http://www.aprs-is.net/javAPRSFilter.aspx, e.g. from your buddies.
+
+
+You should choose a rotate address for your region from the "Tier 2 APRS-IS servers":http://aprs2.net/ or a server from "APRS-IS server list":http://www.aprs-is.net/APRSServers.aspx.
+
+h3. UDP
+
+The packet is sent via UDP to port 8080. This is unreliable and packets may be lost without a message. Nevertheless, because there is no feedback, APRSdroid shows them as "UDP OK". You need to check an external reference like aprs.fi to see if your packets actually arrived.
 
 *Possible server:* srvr.aprs-is.net
 
@@ -47,12 +60,10 @@ Packets are sent via "HTTP":http://aprs-is.net/SendOnlyPorts.aspx. This is more 
 
 *Possible server:* srvr.aprs-is.net
 
-h3. TCP connection
-
-This maintains a connection to an APRS-IS server, as long as your tracking service is running. You will receive packets from near-by stations (use the **Neighbour radius** option).
-
-You should choose a server in your region from the "APRS-IS server list":http://www.aprs-is.net/APRSServers.aspx
-
 h3. AFSK via Speaker
 
-You can connect the audio output (or a bluetooth headset) to your radio transceiver. APRSdroid will modulate its packets directly via AFSK. The server value is ignored.
+You can connect the audio output (or a bluetooth headset) to your radio transceiver. APRSdroid will modulate its packets directly via AFSK.
+
+You can set the *Digipeater path* to influence how the packet is repeated.
+
+Use the *Frame Sync Prefix* to fine-tune your VOX control.
