@@ -11,6 +11,8 @@ Please provide the following when you create a [new issue](https://github.com/ge
  * What was the expected outcome?
  * What happened instead?
 
+Please also check if the GPS status icon appears, blinks and lights up permanently when APRSdroid should be sending position reports.
+
 ## Provide a LogCat
 
 Android devices have an internal buffer storing program debug messages. Please provide the content of this buffer **immediately after you encountered the problem**.
