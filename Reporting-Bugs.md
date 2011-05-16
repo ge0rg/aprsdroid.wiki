@@ -1,0 +1,24 @@
+# How to best report APRSdroid bugs
+
+If you encounter a problem with APRSdroid, we will do our best to fix it. However, to be able to do so we will need some information from you.
+
+Please provide the following when you create a [new issue](https://github.com/ge0rg/aprsdroid/issues/new) in the bug tracker.
+
+## Describe the Situation
+
+ * What did you want to accomplish?
+ * What were the exact steps you performed?
+ * What was the expected outcome?
+ * What happened instead?
+
+## Provide a LogCat
+
+Android devices have an internal buffer storing program debug messages. Please provide the content of this buffer **immediately after you encountered the problem**.
+
+There are several ways to extract the logcat:
+
+ * [Log Collector](https://market.android.com/details?id=com.xtralogic.android.logcollector) is an app that can send the log via E-Mail.
+ * [aLogCat](https://market.android.com/details?id=org.jtb.alogcat) can store the log to SD-Card.
+ * With the Android SDK, you can obtain the log via [USB debugging](http://developer.android.com/guide/developing/tools/adb.html#logcat).
+
+Please check that the log does not contain any personal information, and upload it to the ticket you create.
