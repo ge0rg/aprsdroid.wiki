@@ -8,6 +8,16 @@ h2. Required tools
 
 *ProGuard*: get the current version "from SourceForge":http://sourceforge.net/project/showfiles.php?group_id=54750 and copy the @proguard.jar@ from the archive to @aprsdroid/tools/@.
 
+h2. Maps Support
+
+APRSdroid is using the "Google Maps API for Android":http://developer.android.com/resources/tutorials/views/hello-mapview.html to display Maps. You need to install the Maps component in your SDK, have an Emulator built with Maps support ("Google Inc.:Google APIs:8" or later is the target).
+
+You will also need a "Maps API key":http://code.google.com/android/maps-api-signup.html which you can place in your @local.properties@ file:
+
+<pre>
+mapsApiKey=0N1kQgxBL5...
+</pre>
+
 h2. Compilation
 
 Compilation is performed using the ANT tool. It should be possible to integrate the project into Eclipse or other frameworks - feel free to document.
