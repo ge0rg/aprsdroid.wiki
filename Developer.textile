@@ -10,13 +10,15 @@ h2. Required tools
 
 h2. Maps Support
 
-APRSdroid is using the "Google Maps API for Android":http://developer.android.com/resources/tutorials/views/hello-mapview.html to display Maps. You need to install the Maps component in your SDK, have an Emulator built with Maps support ("Google Inc.:Google APIs:8" or later is the target).
+APRSdroid is using the "Google Maps API for Android":http://developer.android.com/resources/tutorials/views/hello-mapview.html to display Maps. You need to install the Maps component in your SDK (From "Available Packages", install "Google APIs by Google Inc., Android API 8"), have an Emulator built with Maps support ("Google Inc.:Google APIs:8" or later is the target).
 
 You will also need a "Maps API key":http://code.google.com/android/maps-api-signup.html which you can place in your @local.properties@ file:
 
 <pre>
 mapsApiKey=0N1kQgxBL5...
 </pre>
+
+Without a correct API key, the map will only display grey squares. You will also need a different API key for a production build.
 
 h2. Compilation
 
@@ -28,6 +30,8 @@ You will probably need to create the Android specific files before compilation.
 android update project -p .
 ant debug
 </pre>
+
+The poject is targeted at API version @Google Inc.:Google APIs:8@, please double-check your @default.properties@ file.
 
 h2. Translation
 
