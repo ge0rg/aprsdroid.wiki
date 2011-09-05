@@ -19,8 +19,8 @@ Android devices have an internal buffer storing program debug messages. Please p
 
 There are several ways to extract the logcat:
 
- * [Log Collector](https://market.android.com/details?id=com.xtralogic.android.logcollector) is an app that can send the log via E-Mail.
- * [aLogCat](https://market.android.com/details?id=org.jtb.alogcat) can store the log to SD-Card.
+ * [Log Collector](https://market.android.com/details?id=com.xtralogic.android.logcollector) ([APK](http://android-log-collector.googlecode.com/files/android-log-collector-1.1.0.apk)) is an app that can send the log via E-Mail.
+ * [aLogCat](https://market.android.com/details?id=org.jtb.alogcat) ([APK](http://alogcat.googlecode.com/files/alogcat-2.3.apk)) can store the log to SD-Card.
  * With the Android SDK, you can obtain the log via [USB debugging](http://developer.android.com/guide/developing/tools/adb.html#logcat).
 
 Please check that the log does not contain any personal information, and upload it to the ticket you create.
