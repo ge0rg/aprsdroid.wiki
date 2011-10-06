@@ -1,4 +1,4 @@
-h1. !http://aprsdroid.org/aprsdroid.png! APRSdroid - APRS for Android
+h1. APRSdroid - APRS for Android
 
 h2. "APRSdroid Home Page":http://aprsdroid.org/
 
