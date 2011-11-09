@@ -2,21 +2,21 @@ h1. APRSdroid - APRS for Android
 
 h2. "APRSdroid Home Page":http://aprsdroid.org/
 
-APRSdroid is an Android application for pushing your current GPS coordinates (and maybe also messages, some day) to the "APRS-IS":http://aprs-is.net/ network.
+APRSdroid is an Android application for interacting with the APRS network. It allows using "APRS-IS":http://aprs-is.net/ or connect to RF via Bluetooth or the phone's speaker.
 
-APRSdroid is Open Source Software written in Scala.
+APRSdroid is Open Source Software written in Scala, licensed under the GPLv2.
 
 Feel free to join "#aprsdroid":http://webchat.freenode.net/?channels=aprsdroid on FreeNode!
 
 h2. Project News
 
-APRSdroid 1.0 has been released to "Android Market":https://market.android.com/details?id=org.aprsdroid.app, and it has a new (mobile-optimized) "home page":http://aprsdroid.org/.
+The current version of APRSdroid can be obtained from "Android Market":https://market.android.com/details?id=org.aprsdroid.app, and from the (mobile-optimized) "home page":http://aprsdroid.org/.
+
+You can subscribe to updates on Twitter: "@APRSdroid":http://twitter.com/aprsdroid
 
 h2. Older news
 
 *2011-04-02* The [[rumors about APRSdroid's death|End of APRSdroid Development]] are greatly exaggerated. Release 1.0 will be released to Android Market in the next month(s?) and will allow you to support the App's development financially. You can "get a glimpse":http://aprsdroid.org/b1 of the current development already.
-
-Also, feel free to donate old Android handsets :)
 
 h2. Download
 
@@ -30,28 +30,35 @@ h2. Contribute
 
 If you want to compile APRSdroid, visit the [[Developer]] page!
 
+h3. Translation
+
 We have created an "APRSdroid translation project":https://translations.launchpad.net/aprsdroid/master/+pots/aprsdroid at launchpad. You can now help translate APRSdroid into your mother tongue!
+
+Translations are merged into the code before each new release! Stay tuned!
+
+h3. SVG Icon Set
 
 The default APRS icons are really ancient. A remake of the set in scalable SVG (which would look good even scaled down to 12x12 pixels) would be really awesome.
 
+* the icons should not be too blurry when rendered at 16x16 pixels (the default size for current apps)
+* it would probably be best to adapt an existing icon set, ie. "this one":http://wa8lmf.net/aprs/APRS_symbols.htm - I am currently using the FINDU symbols from that page, because they have an easy to use layout, an image with 16x12 tiles, one icon each.
+* it would be really cool to have the icons work both on a black and on a light background (the current version of aprsdroid has icons in the black-background hub view) - or maybe two versions for different backgrunds.
+
 h2. Screenshots
 
-|!http://aprsdroid.org/shots/hub.png!|!http://aprsdroid.org/shots/mapview.png!|
-
-h2. State of Development
-
-This project is in a beta phase. Plans exist to release version 1.0 to the Android market in the first half of 2011.
+|!http://aprsdroid.org/shots/hub-1.1.2.png!|!http://aprsdroid.org/shots/mapview-1.1.2.png!|!http://aprsdroid.org/shots/newmsg-1.1.2.png!|
 
 h2. Features
 
 The following features are supported by APRSdroid:
 
-* Creation of APRS position reports
-* Post packets using "HTTP, UDP":http://aprs-is.net/SendOnlyPorts.aspx, TCP or AFSK via speaker
-* Configuration dialog for callsign, update period, server
+* Transmission of APRS position reports (periodic and "SmartBeaconing™":http://www.hamhud.net/hh2/smartbeacon.html)
 * Send speed + direction + altitude if available
+* Post packets using "HTTP, UDP":http://aprs-is.net/SendOnlyPorts.aspx, TCP, Bluetooth-to-TNC or AFSK via speaker
+* Configuration dialog for callsign, update period, server
 * Posted on some Markets: "SlideME":http://slideme.org/application/aprsdroid "AndAppStore":http://andappstore.com/AndroidApplications/apps/APRSdroid
 * Log window for previous tracks
+* Hub view showing neighboring stations
 * Map view of neighbor stations (so far only with TCP)
 * Display status bar notification when in background
 
@@ -61,8 +68,6 @@ h2. TODO for versions 1.x
 # Add a night mode theme
 # Graphical selector for the APRS icon
 # Change distance and interval to sliders (would fix crash on invalid input as well)
-# Implement smart beaconing
-# Bluetooth TNC support
 # use soundcard for RX (TX works already)
 # Stop logging on low battery
 
