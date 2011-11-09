@@ -4,15 +4,19 @@ These values are used to identify you as a HAM radio operator.
 
 The passcode is required by the APRS-IS network and not specific to APRSdroid. You can use your existing APRS-IS passcode or "request a passcode":http://aprsdroid.org/passcode/ if you are new to APRS-IS.
 
-h2. SSID, Symbol, status message
+h2. APRS Settings
 
-The *SSID* represents the basic type of device you want to represent. Typical values are *7* for handheld, *9* for mobile or *10* for APRS-IS.
+h3. SSID
+
+The *SSID* represents the basic type of device you want to represent. Typical values are *5* for a 3G device, *7* for handheld, *9* for mobile or *10* for APRS-IS.
+
+h3. Position reports: symbol and comment
 
 In the *APRS symbol* field you can enter the text representation of your symbol. @/$@ represents a Phone (booth) icon, @/[@ is a running person. Please check the "APRS symbol reference":http://wa8lmf.net/aprs/APRS_symbols.htm for a full list and encoding rules. You can use overlay symbols as well!
 
-The *status message* can contain information about yourself, but you can as well post your QRG in it: just write the frequency as *xxx.xxxMHz* or use "other optional fields":http://aprs.org/info/freqspec.txt.
+The *comment* can contain information about yourself, but you can as well post your QRG in it: just write the frequency as *xxx.xxxMHz* or use "other optional fields":http://aprs.org/info/freqspec.txt.
 
-h2. Update distance and interval
+h3. Update distance and interval
 
 The values for update distance and interval are always checked together, before an update is sent. This is meant to reduce the traffic on the APRS radio band.
 
@@ -23,11 +27,11 @@ If you want to send updates every minute, regardless of your movement, you have 
 
 Unfortunately, there is no easy way in Android to receive location updates when either condition is met, without using too much battery.
 
-h2. GPS Precision
+h3. GPS Precision
 
 The *GPS precision* setting allows to tune position quality vs. battery use. *Low* will use the first GPS result available; *Medium* will keep GPS on for 30 seconds and use the latest result; *High* will keep GPS on all the time.
 
-h2. Network Location
+h3. Network Location
 
 The network location field allows to use GSM/3G and WiFi networks to obtain your position. This data is not very precise (100m..10km) and can cause duplicate position reports. However, it has a significantly lower battery use than GPS.
 
@@ -35,7 +39,7 @@ h2. Connection Type
 
 Use this setting to choose what protocol APRSdroid should use. You can configure the chosen protocol using *Connection Preferences*.
 
-The following protocols are available as of 1.0:
+The following protocols are available as of 1.1:
 
 h3. TCP Connection
 
@@ -47,6 +51,12 @@ You can use the *Neighbor radius* to set the area you are interested in, and the
 
 
 You should choose a rotate address for your region from the "Tier 2 APRS-IS servers":http://aprs2.net/ or a server from "APRS-IS server list":http://www.aprs-is.net/APRSServers.aspx.
+
+h3. Bluetooth TNC
+
+You can pair a bluetooth serial adapter from the Android preferences, then use this adapter to connect to a serial TNC in KISS mode.
+
+It is possible to set the bluetooth channel to connect to the TNC (leave empty for auto-discovery of SPP).
 
 h3. UDP
 
@@ -67,3 +77,17 @@ You can connect the audio output (or a bluetooth headset) to your radio transcei
 You can set the *Digipeater path* to influence how the packet is repeated.
 
 Use the *Frame Sync Prefix* to fine-tune your VOX control.
+
+h3. Connection Logging
+
+Enable this to see additional information from the connection backend in the APRSdroid Log.
+
+h2. Display and Notifications
+
+h3. Keep screen on
+
+When APRSdroid is the foreground activity, the screen will be kept on. This has a significant effect on the battery!
+
+h3. Notifications
+
+You can configure notifications for incoming messages and outgoing position reports.
