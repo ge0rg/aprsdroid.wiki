@@ -1,7 +1,11 @@
 # Projects using APRSdroid
 
-## Integration with Hardware TNCs
+## Hardware TNCs
 
  * [Kenwood TH-D7 2.0 with Bluetooth module](http://ok1djo.howto.cz/wordpress/?p=44) ([Video](http://www.youtube.com/watch?v=AwpWiogHo0o), [Gallery](http://ok1djo.howto.cz/wordpress/?p=91))
- * [ICom D-Star gateway using ATMEGA and BTM-222 bluetooth module](http://www.kh-gps.de/ser2bt.htm) (german)
+ * [ICom D-Star gateway using ATMEGA and BTM-222 bluetooth module](http://www.kh-gps.de/ser2bt.htm) (German)
  * [TinyTrak 4 with Bluetooth daughterboard](http://vk7hse.hobby-site.org/blog/2011/11/tinytrak4-bluetooth/)
+
+## Sound Card Interfaces
+
+ * [Sound cable to UV-3R](http://www.aprs.cz/index.php?option=com_content&view=article&id=217%3Aaprsdroid-a-uv-3r&catid=46%3Amobilni-zarizeni&Itemid=1) (Czech)
