@@ -17,3 +17,7 @@ Please check the following:
 ### Why is the service stopping immediately?
 
 The service automatically stops if it can not ensure a working TCP or Bluetooth connection. You can see the reason for stopping in the Log (Menu -> Show Log)
+
+### Why does APRSdroid not run on my low-cost chinese Tablet?
+
+APRSdroid requires the Google Maps library to be present on your device. Usually this is the case on all "with Google[tm]" phones and tablets. If your device is not officially branded, you have to manually install Google Maps or use the [OSM version](http://aprsdroid.org/osm/) of APRSdroid.
