@@ -15,7 +15,23 @@ Please also check if the GPS status icon appears, blinks and lights up permanent
 
 ## Provide a LogCat
 
-Android devices have an internal buffer storing program debug messages. Please provide the content of this buffer **immediately after you encountered the problem**.
+Android devices have an internal buffer storing program debug messages. Please provide the content of this buffer when the problem happened.
+
+### Recommended: CatLog
+
+The best way to achieve this is the [CatLog](https://play.google.com/store/apps/details?id=com.nolanlawson.logcat) app.
+
+1. Launch CatLog
+1. Press "Menu" / "Record", then "Ok" to start a background logcat recorder
+1. Do whatever is needed to reproduce the application crash / bug
+1. Tap on the "Log recording in progress" notification to stop the recorder
+1. Send the log file from `catlog/saved_logs` on your SD card via e-mail or append it to a GitHub bug report
+
+### Alternatives
+
+If permanent recording is not possible, you have to resort to other means.
+
+Normally, the phone's buffer is limited, so you need to get the content of the logcat buffer **immediately after you encountered the problem**.
 
 There are several ways to extract the logcat:
 
