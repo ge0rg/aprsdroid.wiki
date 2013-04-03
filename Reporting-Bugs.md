@@ -17,6 +17,8 @@ Please also check if the GPS status icon appears, blinks and lights up permanent
 
 Android devices have an internal buffer storing program debug messages. Please provide the content of this buffer when the problem happened.
 
+**Warning:** starting with Android 4.1, root permissions are required to obtain a logcat.
+
 ### Recommended: CatLog
 
 The best way to achieve this is the [CatLog](https://play.google.com/store/apps/details?id=com.nolanlawson.logcat) app.
