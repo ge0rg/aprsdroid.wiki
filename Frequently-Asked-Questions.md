@@ -28,6 +28,14 @@ There are three possible causes for APRSdroid draining your battery very fast:
 
 The service automatically stops if it can not ensure a working TCP or Bluetooth connection. You can see the reason for stopping in the Log (Menu -> Show Log)
 
+### How do I automate APRSdroid (with e.g. Tasker)
+
+In [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm), you can start the APRSdroid *service* with the following task:
+
+ * Action Category: *Misc* then *Send Intent*
+ * Action: org.aprsdroid.app.SERVICE
+ * Target: *Service* (instead of the default Broadcast Receiver)
+
 ### Why does APRSdroid not run on my low-cost chinese Tablet?
 
 APRSdroid requires the Google Maps library to be present on your device. Usually this is the case on all "with Google[tm]" phones and tablets. If your device is not officially branded, you have to manually install Google Maps or use the [OSM version](http://aprsdroid.org/osm/) of APRSdroid.
