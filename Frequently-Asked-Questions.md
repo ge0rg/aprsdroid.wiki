@@ -21,7 +21,7 @@ This can have many reasons which need to be diagnosed individually:
 Internet connection: 
 
 1. Are you properly connected to your APRS-IS server? Please enable *Connection Logging* in the preferences and then check the *Log View* for error or success messages. When using TCP, you will see periodic messages from your server, other connection protocols are discouraged and should not be used.
-2. Are you using an official APRS-IS server that is connected to the core network?
+2. Are you using the default APRS-IS server (euro.aprs2.net)? Custom servers might not forward your packets to the APRS-IS network, please only change the server after verifying that everything else works.
 3. Can you see your packets in another client connected to the same server?
 4. ...to another APRS-IS server?
 
