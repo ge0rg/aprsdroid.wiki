@@ -14,6 +14,34 @@ Please check the following:
 * Is your own position report up to date?  (Menu -> Show Hub, your own entry's date/time)
 * Are there any errors in the Log (Menu -> Show Log)
 
+### Why am I not showing up on aprs.fi?
+
+This can have many reasons which need to be diagnosed individually:
+
+Internet connection: 
+
+1. Are you properly connected to your APRS-IS server? Please enable *Connection Logging* in the preferences and then check the *Log View* for error or success messages. When using TCP, you will see periodic messages from your server, other connection protocols are discouraged and should not be used.
+2. Are you using an official APRS-IS server that is connected to the core network?
+3. Can you see your packets in another client connected to the same server?
+4. ...to another APRS-IS server?
+
+Radio:
+
+1. Is your radio set to the correct frequency (144.390MHz in the Americas, 144.800MHz in Europe, other regions may vary)?
+2. Does your VOX circuitry work? Check the TX light on the radio when APRSdroid is sending!
+3. Double-check with another radio set to the same frequency - are you hearing the AFSK "burp" sound?
+4. Are you near to a digipeater or iGate that could forward your packets?
+
+Common issues:
+
+1. Do you have a good GPS reception (the GPS icon in the statusbar should be lighted permanently)?
+2. Is APRSdroid generating position packets (green lines in the *Log View*, or your callsign appearing in yellow at the top of the *Hub View*)?
+3. Are there problems sending out the position packets (check the status text in the Log View)?
+4. Can you see your packets in another APRS-IS client?
+5. Can you see your packets in [aprs.fi's raw log](http://aprs.fi/?c=raw)? Please enter your **full callsign with SSID**!
+
+Depending on how far you came, the cause is different, and therefore different measures need to be taken. When reporting a problem, please provide the answers to every of the above questions!
+
 ### Why is APRSdroid eating my battery?
 
 There are three possible causes for APRSdroid draining your battery very fast:
