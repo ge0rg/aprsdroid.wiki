@@ -16,7 +16,7 @@ There are also several ways to connect to the APRS network ("Connection Protocol
 
 * "APRS-IS":http://aprs-is.net/ - APRS over the Internet, using a WiFi or mobile data connection
 * Connection with a TNC (currently supported only using a Bluetooth-Serial adapter, "Bluetooth-TNC") attached to a radio
-* Direct audio connection to a radio ("AFSK":http://de.wikipedia.org/wiki/Audio_Frequency_Shift_Keying)
+* Direct audio connection to a radio ("AFSK":https://en.wikipedia.org/wiki/Frequency-shift_keying#Audio_FSK)
 * Kenwood APRS-capable HT/Mobile integration (APRSdroid simulates a NMEA-GPS to feed the Kenwood and parses its waypoint output)
 
 
