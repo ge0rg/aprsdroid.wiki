@@ -10,6 +10,7 @@ Please provide the following when you create a [new issue](https://github.com/ge
  * What were the exact steps you performed?
  * What was the expected outcome?
  * What happened instead?
+ * What APRSdroid configuration were you using (SmartBeaconing/Periodic/..., TCP/Bluetooth/AFSK/...)?
 
 Please also check if the GPS status icon appears, blinks and lights up permanently when APRSdroid should be sending position reports.
 
