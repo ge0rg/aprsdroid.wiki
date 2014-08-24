@@ -4,9 +4,9 @@ By virtue of the masters of APRS-IS, issuing a passcode has to be a manual proce
 
 However, you should be able to use the same passcode with all APRS-IS applications, and you should be able to obtain one from your local iGate operator as well.
 
-### How can I configure APRSdroid on the Samsung Galaxy S5?
+### How can I configure APRSdroid on the Samsung Galaxy S5, LG G3 and other KitKat phones?
 
-The S5 does not have a "menu" button any more. You can open the menu by **long-pressing the multi-task button**. The next major release of APRSdroid will feature its own options menu, stay tuned!
+The new smartphones do not have a "menu" button any more. You can open the APRSdroid menu by **long-pressing the multi-task (recent tasks) button**. The next major release of APRSdroid will feature its own options menu, stay tuned!
 
 ### Why am I the only station on the map?
 
