@@ -64,20 +64,20 @@ The service automatically stops if it can not ensure a working TCP or Bluetooth 
 
 In [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm), you can start the APRSdroid *service* with the following task:
 
- * Action Category: *Misc* then *Send Intent*
+ * Action Category: *System* then *Send Intent*
  * Action: `org.aprsdroid.app.SERVICE`
  * Target: *Service* (instead of the default Broadcast Receiver)
 
 To send a packet:
 
- * Action Category: *Misc* then *Send Intent*
+ * Action Category: *System* then *Send Intent*
  * Action: `org.aprsdroid.app.SEND_PACKET`
  * Data: **verbatim** packet content, i.e. `> surfing the web`
  * Target: *Service* (instead of the default Broadcast Receiver)
 
 To stop APRSdroid:
 
- * Action Category: *Misc* then *Send Intent*
+ * Action Category: *Systen* then *Send Intent*
  * Action: `org.aprsdroid.app.SERVICE_STOP`
  * Target: *Service* (instead of the default Broadcast Receiver)
 
