@@ -4,13 +4,15 @@ APRSdroid is written in Scala. To compile it, you will need the Scala compiler a
 
 h2. Required tools
 
-*Scala*: Obtain the "Scala distribution package":http://www.scala-lang.org/downloads (2.8.1 has been tested). After unpacking, copy @scala-compiler.jar@and @scala-library.jar@ from @lib/@ to @aprsdroid/tools/@.
+*Scala*: Obtain the "Scala distribution package":http://www.scala-lang.org/downloads (2.8.2 has been tested). After unpacking, copy @scala-compiler.jar@and @scala-library.jar@ from @lib/@ to @aprsdroid/tools/@.
 
 *ProGuard*: get the current version "from SourceForge":http://sourceforge.net/project/showfiles.php?group_id=54750 and copy the @proguard.jar@ from the archive to @aprsdroid/tools/@.
 
 h2. Maps Support
 
-APRSdroid is using the "Google Maps API for Android":http://developer.android.com/resources/tutorials/views/hello-mapview.html to display Maps. You need to install the Maps component in your SDK (From "Available Packages", install "Google APIs by Google Inc., Android API 8"), have an Emulator built with Maps support ("Google Inc.:Google APIs:8" or later is the target).
+APRSdroid is using the "Google Maps API for Android":http://developer.android.com/resources/tutorials/views/hello-mapview.html or alternatively the MapsForge library to display Maps (@mapsforge@ branch). The following steps are only needed for the Google Maps version.
+
+You need to install the Maps component in your SDK (From "Available Packages", install "Google APIs by Google Inc., Android API 19"), have an Emulator built with Maps support ("Google Inc.:Google APIs:19" or later is the target).
 
 You will also need a "Maps API key":http://code.google.com/android/maps-api-signup.html which you can place in your @local.properties@ file:
 
@@ -26,12 +28,31 @@ Compilation is performed using the ANT tool. It should be possible to integrate 
 
 You will probably need to create the Android specific files before compilation.
 
+APRSdroid currently is using a quick&dirty hacked together integration of PacketDroid's multimon engine, which needs to be copied over or symlinked into the APRSdroid source.
+
+**Build environment preparation:**
+
 <pre>
+# create Android project files
 android update project -p .
+
+# check out PacketDroid
+git clone -b aprsdroid https://github.com/ge0rg/PacketDroid.git
+# symlink to required PacketDroid files
+ln -s PacketDroid/jni
+cd src
+ln -s ../PacketDroid/src/com/jazzido/PacketDroid/AudioBufferProcessor.java
+ln -s ../PacketDroid/src/com/jazzido/PacketDroid/PacketCallback.java
+</pre>
+
+**Compilation:**
+
+<pre>
+$ANDROID_NDK_HOME/ndk-build
 ant debug
 </pre>
 
-The poject is targeted at API version @Google Inc.:Google APIs:8@, please double-check your @default.properties@ file.
+The poject is targeted at API version @Google Inc.:Google APIs:19@, please double-check your @project.properties@ file.
 
 h2. Translation
 
