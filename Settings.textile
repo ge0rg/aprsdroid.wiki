@@ -126,7 +126,7 @@ You can connect an audio cable (or a bluetooth headset) to your radio transceive
 
 The *High-Quality Demodulator* is based on "javAX25":https://github.com/sivantoledo/javAX25 by Sivan, 4X6IZ and requires Android 2.2 and a modern CPU to operate. However, it provides a significant boost in decoding quality and allows to use a Bluetooth headset.
 
-Set the *Frame Sync Prefix* in [ms] to fine-tune your VOX control.
+Set the *Frame Sync Prefix* in [ms] to fine-tune your VOX control.  AFSK output is on the left channel.  Be sure to turn off ring tones and notifications from your phone/tablet to keep them from being transmitted inadvertently.
 
 h3. Connection Logging
 
