@@ -6,15 +6,18 @@ However, you should be able to use the same passcode with all APRS-IS applicatio
 
 ### How can I configure APRSdroid on the Samsung Galaxy S5, LG G3 and other KitKat phones?
 
-The new smartphones do not have a "menu" button any more. You can open the APRSdroid menu by **long-pressing the multi-task (recent tasks) button**. The next major release of APRSdroid will feature its own options menu, stay tuned!
+The new smartphones do not have a "menu" button any more. APRSdroid 1.3 and later has an action bar with a menu to compensate for that.
+
+If you are stuck with an older APRSdroid for whatever reason, you can open the APRSdroid menu by **long-pressing the multi-task (recent tasks) button**. The next major release of APRSdroid will feature its own options menu, stay tuned!
 
 ### Why am I the only station on the map?
 
 Please check the following:
 
-* Is the APRSdroid service running (APRSdroid icon in the status bar). Push "Start tracking" to enable.
+* Is the APRSdroid service running (APRSdroid icon in the notification bar). Push "Start tracking" to enable.
 * Is GPS activated?
-* Are you using a TCP or Bluetooth connection? (The other connection types do not support displaying of other stations)
+* Do you have a [GPS fix](https://play.google.com/store/apps/details?id=com.eclipsim.gpsstatus2)?
+* Are you using UDP or HTTP? These connection types do not support displaying of other stations.
 * Is your own position report up to date?  (Menu -> Show Hub, your own entry's date/time)
 * Are there any errors in the Log (Menu -> Show Log)
 
@@ -32,13 +35,15 @@ Internet connection:
 Radio:
 
 1. Is your radio set to the correct frequency (144.390MHz in the Americas, 144.800MHz in Europe, other regions may vary)?
-2. Does your VOX circuitry work? Check the TX light on the radio when APRSdroid is sending!
-3. Double-check with another radio set to the same frequency - are you hearing the AFSK "burp" sound?
-4. Are you near to a digipeater or iGate that could forward your packets?
+2. Is your output volume set up correctly?
+3. Does your VOX circuitry work? Check the TX light on the radio when APRSdroid is sending! When in doubt, increase the frame sync prefix to 500ms or 800ms.
+4. Double-check with another radio set to the same frequency - are you hearing the AFSK "burp" sound?
+5. Can another APRS-enabled radio decode your packets?
+6. Are you near to a digipeater or iGate that will hear and forward your packets?
 
 Common issues:
 
-1. Do you have a good GPS reception (the GPS icon in the statusbar should be lighted permanently)?
+1. Do you have a good GPS reception?
 2. Is APRSdroid generating position packets (green lines in the *Log View*, or your callsign appearing in yellow at the top of the *Hub View*)?
 3. Are there problems sending out the position packets (check the status text in the Log View)?
 4. Can you see your packets in another APRS-IS client?
@@ -58,9 +63,11 @@ There are three possible causes for APRSdroid draining your battery very fast:
 
 ### Why is the service stopping immediately?
 
-The service automatically stops if it can not ensure a working TCP or Bluetooth connection. You can see the reason for stopping in the Log (Menu -> Show Log)
+The service automatically stops if it can not ensure a working backend connection. You can see the reason for stopping in the Log (Menu -> Show Log)
 
 ### How do I automate APRSdroid (with e.g. Tasker)
+
+APRSdroid has a mighty [Inter-App API](https://aprsdroid.org/api/). You can write your own apps to interface it ([Text-to-Speech example](https://github.com/ge0rg/aprsdroid-speaker)), or use existing automation apps.
 
 In [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm), you can start the APRSdroid *service* with the following task:
 
