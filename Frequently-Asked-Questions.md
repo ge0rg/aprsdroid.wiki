@@ -10,6 +10,12 @@ The new smartphones do not have a "menu" button any more. APRSdroid 1.3 and late
 
 If you are stuck with an older APRSdroid for whatever reason, you can open the APRSdroid menu by **long-pressing the multi-task (recent tasks) button**. The next major release of APRSdroid will feature its own options menu, stay tuned!
 
+### "Your device isn't compatible with this version." (most often on low-cost Chinese devices)
+
+APRSdroid requires the Google Maps framework library to be present on your device. Google-branded devices are shipped with both Google Play and Maps. If you installed Google Play from a third-party source, you also need to install Google Maps from there.
+
+Alternatively, you can use the [OSM version](https://aprsdroid.org/osm/) of APRSdroid.
+
 ### Why am I the only station on the map?
 
 Please check the following:
@@ -47,7 +53,7 @@ Common issues:
 2. Is APRSdroid generating position packets (green lines in the *Log View*, or your callsign appearing in yellow at the top of the *Hub View*)?
 3. Are there problems sending out the position packets (check the status text in the Log View)?
 4. Can you see your packets in another APRS-IS client?
-5. Can you see your packets in [aprs.fi's raw log](http://aprs.fi/?c=raw)? Please enter your **full callsign with SSID**!
+5. Can you see your packets in [aprs.fi's raw log](https://aprs.fi/?c=raw)? Please enter your **full callsign with SSID**!
 
 Depending on how far you came, the cause is different, and therefore different measures need to be taken. When reporting a problem, please provide the answers to every of the above questions!
 
@@ -91,6 +97,3 @@ To stop APRSdroid:
  * Package: `org.aprsdroid.app`
  * Target: *Service* (instead of the default Broadcast Receiver)
 
-### Why does APRSdroid not run on my low-cost chinese Tablet?
-
-APRSdroid requires the Google Maps library to be present on your device. Usually this is the case on all "with Google[tm]" phones and tablets. If your device is not officially branded, you have to manually install Google Maps or use the [OSM version](http://aprsdroid.org/osm/) of APRSdroid.
