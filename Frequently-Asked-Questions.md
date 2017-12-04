@@ -4,12 +4,6 @@ By virtue of the masters of APRS-IS, issuing a passcode has to be a manual proce
 
 However, you should be able to use the same passcode with all APRS-IS applications, and you should be able to obtain one from your local iGate operator as well.
 
-### How can I configure APRSdroid on the Samsung Galaxy S5, LG G3 and other KitKat phones?
-
-The new smartphones do not have a "menu" button any more. APRSdroid 1.3 and later has an action bar with a menu to compensate for that.
-
-If you are stuck with an older APRSdroid for whatever reason, you can open the APRSdroid menu by **long-pressing the multi-task (recent tasks) button**. The next major release of APRSdroid will feature its own options menu, stay tuned!
-
 ### "Your device isn't compatible with this version." (most often on low-cost Chinese devices)
 
 APRSdroid requires the Google Maps framework library to be present on your device. Google-branded devices are shipped with both Google Play and Maps. If you installed Google Play from a third-party source, you also need to install Google Maps from there.
@@ -96,4 +90,10 @@ To stop APRSdroid:
  * Action: `org.aprsdroid.app.SERVICE_STOP`
  * Package: `org.aprsdroid.app`
  * Target: *Service* (instead of the default Broadcast Receiver)
+
+### How can I configure APRSdroid on the Samsung Galaxy S5, LG G3 and other KitKat phones?
+
+The new smartphones do not have a "menu" button any more. APRSdroid 1.3 and later has an action bar with a menu to compensate for that.
+
+If you are stuck with an older APRSdroid for whatever reason, you can open the APRSdroid menu by **long-pressing the multi-task (recent tasks) button**. The next major release of APRSdroid will feature its own options menu, stay tuned!
 
