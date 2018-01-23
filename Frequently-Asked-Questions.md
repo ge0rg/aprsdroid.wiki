@@ -65,6 +65,15 @@ There are three possible causes for APRSdroid draining your battery very fast:
 
 The service automatically stops if it can not ensure a working backend connection. You can see the reason for stopping in the Log (Menu -> Show Log)
 
+### "SmartBeaconing™ requires GPS!" (often on a Tablet/netbook device)
+
+APRSdroid is using SmartBeaconing™ by default to achieve the best position precision. Many tablet and netbook devices do not have a built-in GPS module, so APRSdroid will not support SmartBeaconing™. There are multiple workaround options:
+
+* Change the *Location Source* in the preferences to *Periodic GPS/Network Position* and enable *Use network location*. This will fall back to rather imprecise WiFi triangulation.
+* Activate *Manual Position* and configure the static GPS coordinates of your home.
+* Use an external Bluetooth GPS dongle with a "Bluetooth GPS" app like [this](https://play.google.com/store/apps/details?id=googoo.android.btgps) or [that](https://play.google.com/store/apps/details?id=de.mobilej.btgps).
+
+
 ### How do I automate APRSdroid (with e.g. Tasker)
 
 APRSdroid has a mighty [Inter-App API](https://aprsdroid.org/api/). You can write your own apps to interface it ([Text-to-Speech example](https://github.com/ge0rg/aprsdroid-speaker)), or use existing automation apps.
