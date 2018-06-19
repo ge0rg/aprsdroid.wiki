@@ -1,0 +1,1 @@
+I want to use offline maps but my phone does not have an sd card slot. where can I put the .map file so that it will be recognized by APRSdroid?
