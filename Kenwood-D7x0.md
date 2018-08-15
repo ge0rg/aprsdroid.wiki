@@ -1,4 +1,4 @@
-There are multiple ways to run APRSdroid in combination with the Kenwood D700, D710 and D710G rigs, depending on which features you want to use. It is slightly confusing that the D7x0 has multiple ports, providing different kind of access.
+There are multiple ways to run APRSdroid in combination with the Kenwood D700, D710 and D710G rigs, depending on which features you want to use. It is slightly confusing that the D7x0 has multiple ports, providing different kinds of access.
 
 * [D7x0 in full APRS mode, APRSdroid for map](#d7x0-in-full-aprs-mode-aprsdroid-for-map)
 * [APRS in APRSdroid, D7x0 as a simple TNC](#aprs-in-aprsdroid-d7x0-as-a-simple-tnc)
@@ -42,8 +42,8 @@ This is a rather uncommon setup, as you are losing the D7x0 APRS features:
     KISS ON
     RESTART
     ```
-* D700: use the **main unit COM port (6-pin mini-DIN)**
-* D710: use the **head unit COM port (6-pin mini-DIN)** (needs verification)
+* D700: use the **main unit COM port (6-pin mini-DIN)** (needs verification)
+* D710: use the **head unit COM port (6-pin mini-DIN)**
 * Bluetooth:
   * Connect a Bluetooth SPP to the COM port
   * Pair the Bluetooth device with your Android
