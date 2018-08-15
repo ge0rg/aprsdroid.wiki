@@ -42,7 +42,7 @@ This is a rather uncommon setup, as you are losing the D7x0 APRS features:
     KISS ON
     RESTART
     ```
-* D700: use the **main unit COM port (6-pin mini-DIN)** (needs verification)
+* D700: use the **main unit PC port (6-pin mini-DIN)** (needs verification)
 * D710: use the **head unit COM port (6-pin mini-DIN)**
 * Bluetooth:
   * Connect a Bluetooth SPP to the COM port
