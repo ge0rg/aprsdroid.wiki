@@ -12,8 +12,10 @@ The D7x0 units provide a full-fledged APRS experience on the head unit (the one 
 * D7x0: does everything APRS
 * APRSdroid: only shows received stations on a map
 
-**Configuration:**
+**Configuration (with GPS from Android):**
 * The D7x0 is configured in `APRS` mode, sends position beacons and does APRS messaging
+  * GPS Port (602): Input = GPS, Output = Waypoint
+  * Waypoint (603): Kenwood, 9-char, all
 * APRSdroid is configured in "Kenwood (NNMEA waypoint)" mode
 * APRSdroid can provide GPS NMEA data to the Kenwood (not needed on 710GA/GE)
 * **Use the D7x0 head unit GPS port (2.5mm)**
@@ -27,6 +29,19 @@ The D7x0 units provide a full-fledged APRS experience on the head unit (the one 
   * Configure APRSdroid to "Kenwood" / "USB Serial"
 
 **[👉 Detailed Instructions](https://aprsdroid.org/kenwood/)**
+
+**Alternative configuration (D710, better packet decoding in APRSdroid, no Android GPS):**
+* The D7x0 is configured in `APRS` mode, sends position beacons and does APRS messaging
+* APRSdroid is configured in "Kenwood (NNMEA waypoint)" mode
+* **Use the D710 head unit COM port (6-pin mini-DIN)** - it will output all received packets in TNC2 format
+* Bluetooth:
+  * Connect a Bluetooth SPP to the head unit COM port
+  * Pair the Bluetooth device with your Android
+  * Configure APRSdroid to "Kenwood" / "Bluetooth SPP"
+* USB Serial:
+  * Connect a USB-serial module to the head unit COM port
+  * Connect the USB serial module to the Android
+  * Configure APRSdroid to "Kenwood" / "USB Serial"
 
 # APRS in APRSdroid, D7x0 as a simple TNC
 
