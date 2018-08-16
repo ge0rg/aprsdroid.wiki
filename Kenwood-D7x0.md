@@ -1,4 +1,4 @@
-There are multiple ways to run APRSdroid in combination with the Kenwood D700, D710 and D710G rigs, depending on which features you want to use. It is slightly confusing that the D7x0 has multiple ports, providing different kinds of access.
+There are multiple ways to run APRSdroid in combination with the Kenwood D700, D710 and D710G rigs, depending on which features you want to use. It is slightly confusing that the D7x0 rigs have multiple ports, providing different kinds of access.
 
 * [D7x0 in full APRS mode, APRSdroid for map](#d7x0-in-full-aprs-mode-aprsdroid-for-map)
 * [APRS in APRSdroid, D7x0 as a simple TNC](#aprs-in-aprsdroid-d7x0-as-a-simple-tnc)
@@ -57,7 +57,7 @@ This is a rather uncommon setup, as you are losing the D7x0 APRS features:
     KISS ON
     RESTART
     ```
-* D700: use the **main unit PC port (6-pin mini-DIN)** (needs verification)
+* D700: use the **main unit PC port (DB9 RS232)**
 * D710: use the **head unit COM port (6-pin mini-DIN)**
 * Bluetooth:
   * Connect a Bluetooth SPP to the COM port
@@ -99,10 +99,12 @@ If you want to have full APRS on both the D7x0 and on APRSdroid, this one is for
 
 ![Kenwood main unit ports](https://aprsdroid.org/kenwood/ports-main.png)
 
+The D700 main unit has a DB9 RS232 port for COM.
+
 ## Head unit
 
 * **GPS**, 2.5mm: input from GPS (optional on D710GA/GE), output of waypoints in NMEA format; –15,0 V ~ +0,5 V / +3,0 V ~ +15,0 V
-* **COM**, 6-pin mini-DIN: this is a RS-232 port for programming
+* **COM**, 6-pin mini-DIN: this is a RS-232 port for programming and packet/APRS operation (not present on the D700)
 
 ![Kenwood head unit ports](https://aprsdroid.org/kenwood/ports-gps.png)
 
