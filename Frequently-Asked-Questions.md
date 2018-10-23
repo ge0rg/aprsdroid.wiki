@@ -90,7 +90,7 @@ To send a packet:
  * Action Category: *System* then *Send Intent*
  * Action: `org.aprsdroid.app.SEND_PACKET`
  * Package: `org.aprsdroid.app`
- * Data: **verbatim** packet content, i.e. `> surfing the web`
+ * Extra: `data:` then the **verbatim** packet content, i.e. `data:> surfing the web` to send the comment "surfing the web"
  * Target: *Service* (instead of the default Broadcast Receiver)
 
 To stop APRSdroid:
