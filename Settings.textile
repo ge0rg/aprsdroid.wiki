@@ -1,6 +1,6 @@
 h2. Short introduction
 
-APRSdroid can be used in different ways, according to your requirements. By default, it connects to APRS via the Internet ("APRS-IS":http://aprs-is.net/) and deploys SmartBeaconing™ for position reports. If you want to change its configuration, there are three main areas you should consider:
+APRSdroid can be used in different ways, according to your requirements. By default, it connects to APRS via the Internet ("APRS-IS":http://aprs-is.net/) and employs SmartBeaconing™ for position reports. If you want to change its configuration, there are three main areas you should consider:
 
 * *APRS Settings* (your callsign and SSID, plus eventual passcode for APRS-IS)
 * *Position Reports* (how and how often your position is reported)
