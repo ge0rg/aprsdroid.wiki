@@ -1,1 +1,3 @@
-Offline maps stored in the Mapbox format are currently **ONLY** supported in the OSM branches of APRSDroid. The new (1.5.0) version will _refuse to load anything but online data from OpenStreetMaps_. After installing, copy the Mapbox file to the primary storage of your Android device, and select it from Preferences > Map file name. APRSDroid also supports rendering maps with a Mapbox XML theme in Settings > Theme file name.
+Offline maps stored in the Mapbox format are currently **ONLY** supported in the OSM branches of APRSDroid. The new (1.5.0) version will _refuse to load anything but online data from OpenStreetMaps_. Mapbox map files are available at http://download.mapsforge.org/maps/v3/. After installing, copy the Mapbox file to the primary storage of your Android device, and select it from Preferences > Map file name. APRSDroid also supports rendering maps with a Mapbox XML theme in Settings > Theme file name.
+
+See: https://aprsdroid.org/osm/
