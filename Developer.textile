@@ -1,10 +1,10 @@
 h1. Developing for APRSdroid
 
-APRSdroid is written in Scala. To compile it, you will need the Scala compiler and runtime. You are also required to install ProGuard to reduce the binary size.
+APRSdroid is written in Scala. To compile it, you will need the Scala compiler and runtime. This should be downloaded automatically as part of the build process. You are also required to install ProGuard to reduce the binary size.
 
 h2. Required tools
 
-*Scala*: Obtain the "Scala distribution package":http://www.scala-lang.org/downloads (2.8.2 has been tested). After unpacking, copy @scala-compiler.jar@and @scala-library.jar@ from @lib/@ to @aprsdroid/tools/@.
+*Android SDK*: You will need the Android SDK which can be downloaded and installed from "Android Studio":https://developer.android.com/studio or you can just download the "Android SDK command-line tools":https://developer.android.com/studio#command-tools. The licenses for the Android APIs and Emulator images need to be accepted before running the build if they have not been installed prior.
 
 *ProGuard*: get the current version "from SourceForge":http://sourceforge.net/project/showfiles.php?group_id=54750 and copy the @proguard.jar@ from the archive to @aprsdroid/tools/@.
 
@@ -12,47 +12,51 @@ h2. Maps Support
 
 APRSdroid is using the "Google Maps API for Android":http://developer.android.com/resources/tutorials/views/hello-mapview.html or alternatively the MapsForge library to display Maps (@mapsforge@ branch). The following steps are only needed for the Google Maps version.
 
-You need to install the Maps component in your SDK (From "Available Packages", install "Google APIs by Google Inc., Android API 19"), have an Emulator built with Maps support ("Google Inc.:Google APIs:19" or later is the target).
+You need to install the Maps component in your SDK (From "Available Packages", install "Google APIs by Google Inc., Android API 28"), have an Emulator built with Maps support ("Google Inc.:Google APIs:28" or later is the target).
 
-You will also need a "Maps API key":http://code.google.com/android/maps-api-signup.html which you can place in your @local.properties@ file:
+You will also need a "Maps API key":http://code.google.com/android/maps-api-signup.html which you can place in the @build.gradle@ file:
 
 <pre>
-mapsApiKey=0N1kQgxBL5...
+resValue "string", "google_maps_key", "0N1kQgxBL5..."
 </pre>
 
 Without a correct API key, the map will only display grey squares. You will also need a different API key for a production build.
 
 h2. Compilation
 
-Compilation is performed using the ANT tool. It should be possible to integrate the project into Eclipse or other frameworks - feel free to document.
+Compilation is performed using the Gradle tool. It should be possible to integrate the project into Android Studio or other frameworks - feel free to document.
 
 You will probably need to create the Android specific files before compilation.
 
-APRSdroid currently is using a quick&dirty hacked together integration of PacketDroid's multimon engine, which needs to be copied over or symlinked into the APRSdroid source.
+APRSdroid currently is using a quick&dirty hacked together integration of PacketDroid's multimon engine.
 
 **Build environment preparation:**
 
-<pre>
-# create Android project files
-android update project -p .
+If using the command-line tools only, they can be installed on Linux as such:
 
-# check out PacketDroid
-git clone -b aprsdroid https://github.com/ge0rg/PacketDroid.git
-# symlink to required PacketDroid files
-ln -s PacketDroid/jni
-cd src
-ln -s ../PacketDroid/src/com/jazzido/PacketDroid/AudioBufferProcessor.java
-ln -s ../PacketDroid/src/com/jazzido/PacketDroid/PacketCallback.java
+<pre>
+export ANDROID_SDK_ROOT="$(pwd)/android"
+mkdir -p "${ANDROID_SDK_ROOT}"
+wget https://dl.google.com/android/repository/commandlinetools-linux-6609375_latest.zip
+unzip commandlinetools-linux-6609375_latest.zip -d android/cmdline-tools
+export PATH="${ANDROID_SDK_ROOT}/cmdline-tools/tools/bin:${PATH}"
+</pre>
+
+After installing them, the licenses can be accepted by running these commands:
+
+<pre>
+mkdir "${ANDROID_SDK_ROOT}/licenses"
+echo 24333f8a63b6825ea9c5514f83c2829b004d1fee > "${ANDROID_SDK_ROOT}/licenses/android-sdk-license"
+echo 84831b9409646a918e30573bab4c9c91346d8abd > "${ANDROID_SDK_ROOT}/licenses/android-sdk-preview-license"
 </pre>
 
 **Compilation:**
 
 <pre>
-$ANDROID_NDK_HOME/ndk-build
-ant debug
+./gradlew build
 </pre>
 
-The poject is targeted at API version @Google Inc.:Google APIs:19@, please double-check your @project.properties@ file.
+The project is targeted at API version @Google Inc.:Google APIs:28@, please double-check your @project.properties@ file.
 
 h2. Translation
 
