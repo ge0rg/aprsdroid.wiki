@@ -14,7 +14,7 @@ APRSdroid is using the "Google Maps API for Android":http://developer.android.co
 
 You need to install the Maps component in your SDK (From "Available Packages", install "Google APIs by Google Inc., Android API 28"), have an Emulator built with Maps support ("Google Inc.:Google APIs:28" or later is the target).
 
-You will also need a "Maps API key":http://code.google.com/android/maps-api-signup.html which you can place in the @build.gradle@ file:
+You will also need a "Maps API key":https://developers.google.com/maps/documentation/android-sdk/get-api-key which you can place in the @build.gradle@ file:
 
 <pre>
 resValue "string", "google_maps_key", "0N1kQgxBL5..."
