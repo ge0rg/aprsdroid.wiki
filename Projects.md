@@ -1,6 +1,6 @@
 # Projects using APRSdroid
 
-##Hardware 
+## Hardware 
  
 ### Bluetooth SPP based KISS TNCs
 
@@ -35,8 +35,8 @@ That being said, here are the sound card interface projects:
  * [PicoAPRS - world's smallest APRS transceiver](http://www.db1nto.de/)
  * [Arduino Nano v3.0 + microAPRS firmware in KISS mode](https://yt7fms.wordpress.com/2015/12/29/aprsdroid-microaprs/)
 
-###Firmware
+### Firmware
 
  * Alternative Firmware for Lora devices. Has KISS TNC compatibility. https://github.com/richonguzman/LoRa_APRS_Tracker
 
-###Software
+### Software
