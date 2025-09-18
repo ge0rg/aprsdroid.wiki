@@ -4,6 +4,8 @@
  
 ### Bluetooth SPP based KISS TNCs
 
+ * Radtel RT-660
+
  * BTech UV-Pro / Vero VR-N76 / Vero VR-N7500 / BTech GMRS-Pro
 
  * [Kenwood TH-D7 2.0 with Bluetooth module](http://ok1djo.howto.cz/wordpress/?p=44) ([Video](http://www.youtube.com/watch?v=AwpWiogHo0o), [Gallery](http://ok1djo.howto.cz/wordpress/?p=91))
