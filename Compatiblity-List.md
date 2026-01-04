@@ -16,7 +16,8 @@
 
  * [Battery-powered Bluetooth KISS TNC](http://www.mobilinkd.com/) created by Rob wx9o / Mobilinkd, [buy now](http://mobilinkd.myshopify.com/)
   
- *KV4P (Needs testing / coordination)
+ * KV4P (Needs testing / coordination)
+
 ### Sound Card Interfaces (AFSK)
 
 **Attention**: while the sound card interface is the  most inexpensive way to connect APRSdroid to a real radio, it has several drawbacks compared to Bluetooth TNCs:
@@ -36,6 +37,7 @@ That being said, here are the sound card interface projects:
 
  * [PicoAPRS - world's smallest APRS transceiver](http://www.db1nto.de/)
  * [Arduino Nano v3.0 + microAPRS firmware in KISS mode](https://yt7fms.wordpress.com/2015/12/29/aprsdroid-microaprs/)
+ * USB2RIG - Digirig clone. Works exactly like an original digirig using the same cable pinout as standard. Can be purchased from aliexpress among other sellers
 
 ### Firmware
 
