@@ -16,7 +16,7 @@
 
  * [Battery-powered Bluetooth KISS TNC](http://www.mobilinkd.com/) created by Rob wx9o / Mobilinkd, [buy now](http://mobilinkd.myshopify.com/)
   
- * KV4P (Needs testing / coordination)
+ * KV4P, now works. It exposes a Serial TNC port and aprsdroid picks it up automatically
 
 ### Sound Card Interfaces (AFSK)
 
